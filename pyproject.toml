@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commission-clawback-guard"
+version = "0.1.0"
+description = "Offline commission audit for plot/flat developers: collection triggers, early release, cancellation clawback, split attribution (EN/BN)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["real-estate", "commission", "clawback", "bangladesh", "sales"]
+
+[project.scripts]
+commission-clawback-guard = "commission_clawback_guard.cli:main"
+
+[tool.setuptools]
+packages = ["commission_clawback_guard"]
