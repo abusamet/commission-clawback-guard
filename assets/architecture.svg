@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0A1428"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#FFC247"/></marker></defs>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle">
+    <rect x="30" y="105" width="210" height="90" rx="14" fill="#12233F" stroke="#36E6B4"/>
+    <text x="135" y="145">Bookings CSV</text><text x="135" y="175" font-size="16" fill="#C7D2E4">sale · collected · paid</text>
+    <rect x="300" y="105" width="240" height="90" rx="14" fill="#12233F" stroke="#36E6B4"/>
+    <text x="420" y="145">Trigger + policy</text><text x="420" y="175" font-size="16" fill="#C7D2E4">earned · held · clawback</text>
+    <rect x="600" y="105" width="240" height="90" rx="14" fill="#12233F" stroke="#FFC247"/>
+    <text x="720" y="145">Verdicts</text><text x="720" y="175" font-size="16" fill="#C7D2E4">pay · recover · flags</text>
+    <rect x="900" y="105" width="260" height="90" rx="14" fill="#12233F" stroke="#FFC247"/>
+    <text x="1030" y="145">Settlement</text><text x="1030" y="175" font-size="16" fill="#C7D2E4">per payee · EN/BN · JSON/CSV</text>
+  </g>
+  <g stroke="#FFC247" stroke-width="3">
+    <line x1="245" y1="150" x2="292" y2="150" marker-end="url(#a)"/>
+    <line x1="545" y1="150" x2="592" y2="150" marker-end="url(#a)"/>
+    <line x1="845" y1="150" x2="892" y2="150" marker-end="url(#a)"/>
+  </g>
+  <text x="600" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">How commission-clawback-guard works</text>
+</svg>

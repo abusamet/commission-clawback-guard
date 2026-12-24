@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" fill="#0A1428"/>
+  <rect x="0" y="300" width="1200" height="6" fill="#FFC247"/>
+  <circle cx="1050" cy="90" r="120" fill="none" stroke="#36E6B4" stroke-width="2" opacity="0.35"/>
+  <circle cx="1050" cy="90" r="70" fill="none" stroke="#FFC247" stroke-width="2" opacity="0.5"/>
+  <text x="70" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">commission-clawback-guard</text>
+  <text x="72" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#36E6B4">Pay commission on collection, claw it back on cancellation — audited.</text>
+  <text x="72" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#C7D2E4">Collection triggers · early-release flags · split attribution · EN/BN reports</text>
+  <text x="72" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#8FA3BF">by Abu Samet Ibna Haque · MIT · zero-dependency Python</text>
+</svg>
