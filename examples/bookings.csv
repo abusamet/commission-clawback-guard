@@ -1,0 +1,7 @@
+booking_id,project,unit,payee,role,sale_value,commission_rate_pct,split_pct,booking_date,collected_amount,commission_paid,advance_paid,tds_pct,trigger_collection_pct,status,retained_amount
+BK-101,River View,P-12,Executive A,executive,6000000,2,100,2026-11-01,3000000,20000,0,5,20,active,0
+BK-102,River View,P-14,Executive A,executive,5000000,2,100,2026-12-10,250000,30000,0,5,20,active,0
+BK-103,Lake Town,F-7B,Broker B,broker,9000000,2,100,2026-10-05,1800000,120000,0,5,10,cancelled,450000
+BK-104,Lake Town,F-9A,Executive C,executive,8000000,1.5,60,2026-11-20,8000000,72000,0,0,50,completed,0
+BK-104,Lake Town,F-9A,Broker D,broker,8000000,1.5,40,2026-11-20,8000000,0,0,0,50,completed,0
+BK-105,River View,P-12,Executive E,executive,6000000,2,100,2026-12-15,600000,0,0,5,20,active,0
